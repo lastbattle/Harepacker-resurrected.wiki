@@ -3,9 +3,6 @@ Welcome to the Harepacker-resurrected wiki!
 Spine animation 8881000
 https://orangemushroom.net/2015/06/17/developers-note-maplestory-reboot-update-introduction-2-and-3/
 
-Release stats
-https://somsubhra.com/github-release-stats/?username=lastbattle&repository=Harepacker-resurrected
-
 ----------
 211040900
 
@@ -46,7 +43,7 @@ Lacheln: Downtown: Downtown
 Lacheln: Collapsing clock tower
 450004850
 
-Ursus:
+Ursus
 970072000
 
 Moras
@@ -55,8 +52,7 @@ Moras
 Limina/ Limen - End of the world
 450012440
 
-Moonbridge -
-last horizon, etc
+Moonbridge - last horizon, etc
 450009230
 450009120
 450009360
