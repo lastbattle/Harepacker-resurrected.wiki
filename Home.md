@@ -31,6 +31,7 @@ Mob001.wz/8881000.img
 -Fix map outlink property pointing to other Map.wz "Map001.wz/bg/Lacheln.img/spine/0 (Map/Back/extinction.img/spine/0/destroycave2.png)
 
 
+# MapIDs for testing spine animations
 to test:
 450005400
 
