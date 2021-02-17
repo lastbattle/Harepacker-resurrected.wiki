@@ -31,23 +31,20 @@ Mob001.wz/8881000.img
 -Fix map outlink property pointing to other Map.wz "Map001.wz/bg/Lacheln.img/spine/0 (Map/Back/extinction.img/spine/0/destroycave2.png)
 
 
-# MapIDs for testing spine animations
-to test:
-450005400
-
-Arcana
+## MapIDs for testing spine animations
+Arcana : Stalk Harp's Forest
 940200218
 
-Lacheln: Downtown: Downtown
+Lacheln: Lacheln Downtown
 450003000
 
 Lacheln: Collapsing clock tower
 450004850
 
-Ursus
+Hidden Street: Ursus
 970072000
 
-Moras
+Moras : Trueffet, That Day 3
 450006420
 
 Limina/ Limen - End of the world
